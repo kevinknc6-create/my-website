@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Weddings - Premium Wedding Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Elegant Weddings</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-image: url('./6.jpg'); background-size: cover; background-position: center;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Your Dream Wedding Awaits</h1>
+            <p class="hero-subtitle">Complete Wedding Planning & Coordination Services</p>
+            <a href="#contact" class="btn btn-primary">Plan Your Perfect Day</a>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Elegant Weddings</h2>
+                <p class="section-subtitle">Creating Unforgettable Wedding Experiences Since 2010</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted Wedding Partner</h3>
+                    <p><strong>Making Dreams Come True!</strong> At Elegant Weddings, we believe that every couple deserves a wedding day that reflects their unique love story. With over a decade of experience, we specialize in creating beautiful, stress-free wedding celebrations that you and your guests will remember forever.</p>
+                    <p>Our team of experienced wedding planners and coordinators is dedicated to bringing your vision to life. From intimate garden ceremonies to grand ballroom celebrations, we handle every detail with care and precision. We combine creativity, organization, and attention to detail to ensure your special day is absolutely perfect.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4>500+</h4>
+                            <p>Weddings Planned</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1000+</h4>
+                            <p>Happy Couples</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>15+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="./1.jpg" alt="Wedding Planning" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px; box-shadow: var(--shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Highlight Section -->
+    <section class="wedding-highlight" style="background: linear-gradient(135deg, rgba(18, 51, 150, 0.95) 0%, rgba(243, 156, 18, 0.95) 100%), url('https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80'); background-size: cover; background-position: center; padding: 80px 0; text-align: center; color: white;">
+        <div class="container">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem; color: white;">Complete Wedding Planning Services</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto;">From initial consultation to your magical day, we handle every detail with precision and care. Let us transform your wedding dreams into a beautiful reality with our comprehensive planning and coordination services.</p>
+            <a href="#contact" class="btn btn-primary" style="background: white; color: var(--secondary-color); font-size: 1.1rem; padding: 18px 45px;">Start Planning Today</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Complete Wedding Planning & Coordination for Your Perfect Day</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" style="background: linear-gradient(135deg, rgba(18, 51, 150, 0.1) 0%, rgba(243, 156, 18, 0.1) 100%); border: 2px solid var(--secondary-color);">
+                    <div class="service-icon">💍</div>
+                    <h3>Full Wedding Planning</h3>
+                    <p><strong>Complete Planning Service!</strong> From concept to execution, we handle every aspect of your wedding. Timeline creation, vendor coordination, budget management, and day-of coordination to ensure your perfect day runs flawlessly.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📅</div>
+                    <h3>Day-of Coordination</h3>
+                    <p>Professional coordination on your wedding day. We manage all vendors, timeline, and details so you can relax and enjoy every moment of your celebration.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏛️</div>
+                    <h3>Venue Selection</h3>
+                    <p>We help you find the perfect venue that matches your style, budget, and guest count. From elegant ballrooms to scenic outdoor locations.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Catering & Menu Planning</h3>
+                    <p>Work with our trusted caterers to create a menu that delights your guests. From elegant plated dinners to creative buffet options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌸</div>
+                    <h3>Floral Design & Décor</h3>
+                    <p>Beautiful floral arrangements and stunning décor that transform your venue into a magical space reflecting your unique style and vision.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Photography & Videography</h3>
+                    <p>Connect with professional photographers and videographers to capture every precious moment of your special day with elegance and artistry.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎵</div>
+                    <h3>Entertainment & Music</h3>
+                    <p>DJs, live bands, and musicians to create the perfect atmosphere. From ceremony music to reception entertainment that keeps guests dancing.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👗</div>
+                    <h3>Bridal Services</h3>
+                    <p>Hair, makeup, and styling services to ensure you look absolutely stunning. We coordinate with top beauty professionals for your perfect bridal look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Wedding Gallery</h2>
+                <p class="section-subtitle">Beautiful Weddings We've Planned & Coordinated</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Ceremonies</button>
+                <button class="filter-btn" data-filter="reception">Receptions</button>
+                <button class="filter-btn" data-filter="decor">Décor</button>
+                <button class="filter-btn" data-filter="details">Details</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="wedding">
+                    <div class="portfolio-image">
+                        <img src="./2.jpg" alt="Wedding Ceremony" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Elegant Ceremony</h3>
+                        <p>Beautiful & Timeless</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="reception">
+                    <div class="portfolio-image">
+                        <img src="./4.jpg" alt="Wedding Reception" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Grand Reception</h3>
+                        <p>Celebration & Joy</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="reception">
+                    <div class="portfolio-image">
+                        <img src="./3.jpg" alt="Wedding Reception" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Reception Décor</h3>
+                        <p>Stunning Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="details">
+                    <div class="portfolio-image">
+                        <img src="./5.jpg" alt="Wedding Details" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Wedding Details</h3>
+                        <p>Every Detail Perfect</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="decor">
+                    <div class="portfolio-image">
+                        <img src="./7.jpg" alt="Wedding Décor" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Floral Arrangements</h3>
+                        <p>Beautiful & Elegant</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="wedding">
+                    <div class="portfolio-image">
+                        <img src="./8.jpg" alt="Wedding Ceremony" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Outdoor Ceremony</h3>
+                        <p>Natural & Romantic</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="decor">
+                    <div class="portfolio-image">
+                        <img src="./9.jpg" alt="Wedding Décor" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Table Settings</h3>
+                        <p>Elegant & Sophisticated</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="reception">
+                    <div class="portfolio-image">
+                        <img src="./10.jpg" alt="Wedding Reception" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Reception Celebration</h3>
+                        <p>Unforgettable Moments</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="wedding">
+                    <div class="portfolio-image">
+                        <img src="./dddd.jpg" alt="Wedding Ceremony" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Perfect Day</h3>
+                        <p>Dreams Come True</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's Plan Your Perfect Wedding Together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h3>Office Location</h3>
+                            <p>123 Wedding Plaza<br>Kigali City, Rwanda</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+250 787 827 215</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>muteteriangelique14@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div>
+                            <h3>Working Hours</h3>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="user_name" id="user_name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="user_email" id="user_email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="user_phone" id="user_phone" placeholder="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <select name="service" id="service" required>
+                            <option value="">Select Service</option>
+                            <option value="full-planning">Full Wedding Planning</option>
+                            <option value="coordination">Day-of Coordination</option>
+                            <option value="venue">Venue Selection</option>
+                            <option value="catering">Catering & Menu Planning</option>
+                            <option value="decor">Floral Design & Décor</option>
+                            <option value="photography">Photography & Videography</option>
+                            <option value="entertainment">Entertainment & Music</option>
+                            <option value="bridal">Bridal Services</option>
+                            <option value="consultation">Initial Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" name="wedding_date" id="wedding_date" placeholder="Preferred Wedding Date">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" id="subject" placeholder="Subject (optional)">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" id="message" placeholder="Tell us about your wedding vision and any specific requirements" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+                    <div id="form-message" style="margin-top: 15px; display: none; padding: 15px; border-radius: 5px; text-align: center;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Elegant Weddings</h3>
+                    <p><strong>Your Dream Wedding Awaits!</strong> Creating unforgettable wedding experiences with passion, creativity, and attention to detail. Specializing in complete wedding planning and coordination.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Full Wedding Planning</a></li>
+                        <li><a href="#services">Day-of Coordination</a></li>
+                        <li><a href="#services">Venue Selection</a></li>
+                        <li><a href="#services">Catering & Menu</a></li>
+                        <li><a href="#services">Floral Design & Décor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get wedding planning tips, inspiration, and special offers.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" name="newsletter_email" id="newsletter_email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </form>
+                    <div id="newsletter-message" style="margin-top: 10px; display: none; padding: 10px; border-radius: 5px; text-align: center; color: white;"></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Elegant Weddings. All rights reserved. | Making Your Dream Wedding Come True</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
